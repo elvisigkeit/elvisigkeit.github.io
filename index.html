@@ -1,1 +1,328 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="shortcut icon" href="/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1,shrink-to-fit=no"/><meta name="theme-color" content="#000000"/><link rel="manifest" href="/manifest.json"/><title>Elvis' Realm</title><link href="/static/css/2.a406230d.chunk.css" rel="stylesheet"><link href="/static/css/main.1b38c49e.chunk.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div><script>!function(l){function e(e){for(var r,t,n=e[0],o=e[1],u=e[2],f=0,i=[];f<n.length;f++)t=n[f],p[t]&&i.push(p[t][0]),p[t]=0;for(r in o)Object.prototype.hasOwnProperty.call(o,r)&&(l[r]=o[r]);for(s&&s(e);i.length;)i.shift()();return c.push.apply(c,u||[]),a()}function a(){for(var e,r=0;r<c.length;r++){for(var t=c[r],n=!0,o=1;o<t.length;o++){var u=t[o];0!==p[u]&&(n=!1)}n&&(c.splice(r--,1),e=f(f.s=t[0]))}return e}var t={},p={1:0},c=[];function f(e){if(t[e])return t[e].exports;var r=t[e]={i:e,l:!1,exports:{}};return l[e].call(r.exports,r,r.exports,f),r.l=!0,r.exports}f.m=l,f.c=t,f.d=function(e,r,t){f.o(e,r)||Object.defineProperty(e,r,{enumerable:!0,get:t})},f.r=function(e){"undefined"!=typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},f.t=function(r,e){if(1&e&&(r=f(r)),8&e)return r;if(4&e&&"object"==typeof r&&r&&r.__esModule)return r;var t=Object.create(null);if(f.r(t),Object.defineProperty(t,"default",{enumerable:!0,value:r}),2&e&&"string"!=typeof r)for(var n in r)f.d(t,n,function(e){return r[e]}.bind(null,n));return t},f.n=function(e){var r=e&&e.__esModule?function(){return e.default}:function(){return e};return f.d(r,"a",r),r},f.o=function(e,r){return Object.prototype.hasOwnProperty.call(e,r)},f.p="/";var r=window.webpackJsonp=window.webpackJsonp||[],n=r.push.bind(r);r.push=e,r=r.slice();for(var o=0;o<r.length;o++)e(r[o]);var s=n;a()}([])</script><script src="/static/js/2.04a01492.chunk.js"></script><script src="/static/js/main.c0bc7cf0.chunk.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Elvis Nobrega — The Athenaeum</title>
+    <meta
+      name="description"
+      content="The private library of Elvis Nobrega — operating systems, the web, statistics, and other curious volumes."
+    />
+    <meta name="theme-color" content="#100e0c" />
+    <meta property="og:title" content="Elvis Nobrega — The Athenaeum" />
+    <meta
+      property="og:description"
+      content="A small, candlelit library of systems, experiments, and half-finished grimoires."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://elvisigkeit.github.io/static/media/athenaeum-hero.webp"
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" as="image" href="/static/media/athenaeum-hero.webp" />
+    <noscript>
+      <style>
+        [data-reveal] {
+          opacity: 1 !important;
+          transform: none !important;
+        }
+      </style>
+    </noscript>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/home.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to the stacks</a>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-head">
+      <a class="monogram" href="/" aria-label="Elvis Nobrega — home">
+        <span>E</span><i aria-hidden="true">·</i><span>N</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#librarian">The Librarian</a>
+        <a href="#library">The Library</a>
+        <a href="#correspondence">Correspondence</a>
+      </nav>
+
+      <a
+        class="head-link"
+        href="https://github.com/elvisigkeit/"
+        target="_blank"
+        rel="noopener"
+        >GitHub <span aria-hidden="true">↗</span></a
+      >
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__veil" aria-hidden="true"></div>
+        <div class="hero__inner">
+          <p class="eyebrow" data-reveal>Ex libris · est. MMXVIII</p>
+          <h1 id="hero-title" data-reveal>
+            Elvis<br /><em>Nobrega</em>
+          </h1>
+          <p class="hero__lede" data-reveal>
+            Keeper of a small, private library of systems — operating systems,
+            the web, and the quiet arithmetic of statistics.
+          </p>
+          <p class="hero__note" data-reveal>
+            Come in. The candles are lit, and nothing here is due back.
+          </p>
+          <div class="hero__actions" data-reveal>
+            <a class="btn btn--solid" href="#library">Enter the library</a>
+            <a
+              class="btn btn--ghost"
+              href="https://github.com/elvisigkeit/"
+              target="_blank"
+              rel="noopener"
+              >whoami <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+        <p class="hero__folio" aria-hidden="true">Vol. I — The Athenaeum</p>
+        <a class="hero__scroll" href="#librarian" aria-label="Scroll to the librarian">
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <div class="ornament" aria-hidden="true"><span>✦</span></div>
+
+      <section id="librarian" class="section librarian" aria-labelledby="librarian-title">
+        <header class="section__head">
+          <p class="kicker" data-reveal>I · The Librarian</p>
+          <h2 id="librarian-title" data-reveal>
+            A life in <em>margins</em> and monospaced type.
+          </h2>
+        </header>
+
+        <div class="librarian__grid">
+          <figure class="portrait" data-reveal>
+            <div class="portrait__frame">
+              <img
+                src="/static/media/me.29a9d8fe.png"
+                alt="Portrait of Elvis Nobrega"
+                width="580"
+                height="580"
+              />
+            </div>
+            <figcaption>Elvis Nobrega — plate I</figcaption>
+          </figure>
+
+          <div class="prose" data-reveal>
+            <p class="dropcap">
+              I am an enthusiast of operating systems, the web and statistics —
+              which is to say, of small rules that add up to something alive. I
+              keep this site the way one keeps a library: slowly, by candlelight,
+              with more books than shelves.
+            </p>
+            <p>
+              Most of what lives here began as a question I could not put down:
+              how a screen learns to blink, how a chessboard becomes a mind, how
+              a chord becomes a room. Some of these volumes are finished. Most
+              are not. That is rather the point.
+            </p>
+            <p class="prose__signature" aria-hidden="true">— E. N.</p>
+          </div>
+
+          <aside class="catalogue" data-reveal aria-label="Catalogue card">
+            <p class="catalogue__label">Catalogue card</p>
+            <dl>
+              <div>
+                <dt>Name</dt>
+                <dd>Elvis Nobrega</dd>
+              </div>
+              <div>
+                <dt>Disciplines</dt>
+                <dd>Operating systems · Web · Statistics</dd>
+              </div>
+              <div>
+                <dt>In residence</dt>
+                <dd>Since 2016</dd>
+              </div>
+              <div>
+                <dt>Currently</dt>
+                <dd>Writing <a href="/keyspace/">Keyspace</a></dd>
+              </div>
+              <div>
+                <dt>Stacks</dt>
+                <dd>
+                  <a href="https://github.com/elvisigkeit/" target="_blank" rel="noopener"
+                    >github.com/elvisigkeit</a
+                  >
+                </dd>
+              </div>
+            </dl>
+            <span class="catalogue__stamp" aria-hidden="true">E·N</span>
+          </aside>
+        </div>
+      </section>
+
+      <div class="ornament" aria-hidden="true"><span>❦</span></div>
+
+      <section id="library" class="section library" aria-labelledby="library-title">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="kicker" data-reveal>II · The Library</p>
+            <h2 id="library-title" data-reveal>
+              Selected <em>works</em> &amp; curiosities.
+            </h2>
+          </div>
+          <p class="section__intro" data-reveal>
+            Six volumes from the stacks — some bound, some still being written.
+            Take one down; they are here to be read.
+          </p>
+        </header>
+
+        <ol class="shelf">
+          <li class="tome" data-reveal>
+            <a href="/keyspace/">
+              <span class="tome__art tome__art--sigil">
+                <span class="tome__call">MU · 2026</span>
+                <img src="/keyspace/favicon.svg" alt="" width="120" height="120" />
+                <span class="tome__new">New</span>
+              </span>
+              <span class="tome__body">
+                <span class="tome__meta">2026 · Published</span>
+                <span class="tome__title">Keyspace</span>
+                <span class="tome__desc"
+                  >A little playground for curious ears — a chromatic piano and
+                  the chords you make with it.</span
+                >
+                <span class="tome__more">Open volume <i aria-hidden="true">→</i></span>
+              </span>
+            </a>
+          </li>
+
+          <li class="tome" data-reveal>
+            <a href="https://github.com/elvisigkeit/match_gateway" target="_blank" rel="noopener">
+              <span class="tome__art" style="--art: url('/static/media/chess.bfb8182b.png')">
+                <span class="tome__call">GV · 2021</span>
+              </span>
+              <span class="tome__body">
+                <span class="tome__meta">2021 · In the stacks</span>
+                <span class="tome__title">CCHESS</span>
+                <span class="tome__desc"
+                  >A small chess world — boards, matches and a gateway that keeps
+                  the pieces honest.</span
+                >
+                <span class="tome__more">Read the source <i aria-hidden="true">↗</i></span>
+              </span>
+            </a>
+          </li>
+
+          <li class="tome" data-reveal>
+            <a href="https://github.com/elvisigkeit/main_color" target="_blank" rel="noopener">
+              <span class="tome__art" style="--art: url('/static/media/pokemon.406036c9.png')">
+                <span class="tome__call">QA · 2020</span>
+              </span>
+              <span class="tome__body">
+                <span class="tome__meta">2020 · In the stacks</span>
+                <span class="tome__title">Pokémon Color Picker</span>
+                <span class="tome__desc"
+                  >A Flutter experiment in colour, collecting and the pleasure of
+                  a well-kept palette.</span
+                >
+                <span class="tome__more">Read the source <i aria-hidden="true">↗</i></span>
+              </span>
+            </a>
+          </li>
+
+          <li class="tome" data-reveal>
+            <a href="https://github.com/elvisigkeit/elvisigkeit.github.io" target="_blank" rel="noopener">
+              <span class="tome__art" style="--art: url('/static/media/portal.f70ae717.png')">
+                <span class="tome__call">TK · 2018</span>
+              </span>
+              <span class="tome__body">
+                <span class="tome__meta">2018 — 2026 · Evergreen</span>
+                <span class="tome__title">This Page</span>
+                <span class="tome__desc"
+                  >The library itself: first a React study, now a room rebuilt in
+                  ink and candlelight.</span
+                >
+                <span class="tome__more">Read the source <i aria-hidden="true">↗</i></span>
+              </span>
+            </a>
+          </li>
+
+          <li class="tome" data-reveal>
+            <a href="/realm">
+              <span class="tome__art" style="--art: url('/static/media/realm.c21e1000.png')">
+                <span class="tome__call">OS · 2018</span>
+              </span>
+              <span class="tome__body">
+                <span class="tome__meta">2018 · Ongoing marginalia</span>
+                <span class="tome__title">Realm</span>
+                <span class="tome__desc"
+                  >Field notes from the long, stubborn work of building an
+                  operating system from almost nothing.</span
+                >
+                <span class="tome__more">Open volume <i aria-hidden="true">→</i></span>
+              </span>
+            </a>
+          </li>
+
+          <li class="tome" data-reveal>
+            <a href="/academia">
+              <span class="tome__art" style="--art: url('/static/media/necronomicon.25a42eb4.png')">
+                <span class="tome__call">LB · 2016</span>
+              </span>
+              <span class="tome__body">
+                <span class="tome__meta">2016 · Rare book</span>
+                <span class="tome__title">Academia</span>
+                <span class="tome__desc"
+                  >An old CSS study in forms, séances and schoolbooks — kept for
+                  sentimental reasons.</span
+                >
+                <span class="tome__more">Open volume <i aria-hidden="true">→</i></span>
+              </span>
+            </a>
+          </li>
+        </ol>
+      </section>
+
+      <section class="marginalia" aria-label="Marginalia">
+        <blockquote data-reveal>
+          <p>“A system is only a spell that has been debugged.”</p>
+          <cite>— from the notebook</cite>
+        </blockquote>
+      </section>
+
+      <section id="correspondence" class="section correspondence" aria-labelledby="correspondence-title">
+        <p class="kicker" data-reveal>III · Correspondence</p>
+        <h2 id="correspondence-title" data-reveal>
+          Leave a note in the <em>margin.</em>
+        </h2>
+        <p data-reveal>
+          If something in these stacks hums at the same frequency, the door is
+          open. I am easiest to find among the shelves on GitHub — bring
+          questions, corrections, or a book recommendation.
+        </p>
+        <div class="contact-links" data-reveal>
+          <a class="btn btn--solid" href="https://github.com/elvisigkeit/" target="_blank" rel="noopener">
+            Find me on GitHub <span aria-hidden="true">↗</span>
+          </a>
+          <a class="btn btn--ghost" href="/keyspace/">Play something first</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-foot">
+      <p class="site-foot__name">Elvis Nobrega <span aria-hidden="true">·</span> The Athenaeum</p>
+      <p class="site-foot__colophon">
+        Hand-bound HTML · Set in Cormorant Garamond &amp; EB Garamond ·
+        <span data-year>2026</span>
+      </p>
+    </footer>
+
+    <script src="/static/home.js" defer></script>
+  </body>
+</html>

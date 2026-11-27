@@ -1,34 +1,28 @@
-/**
- * Welcome to your Workbox-powered service worker!
- *
- * You'll need to register this file in your web app and you should
- * disable HTTP caching for this file too.
- * See https://goo.gl/nhQhGp
- *
- * The rest of the code is auto-generated. Please don't update this file
- * directly; instead, make changes to your Workbox build configuration
- * and re-run your build process.
- * See https://goo.gl/2aRDsh
- */
+/* The 2018 CRA service worker is retired.
+   This replacement clears its caches and unregisters itself, so the
+   Athenaeum is served fresh from the network. It handles no fetches. */
 
-importScripts("https://storage.googleapis.com/workbox-cdn/releases/3.6.3/workbox-sw.js");
+self.addEventListener("install", function () {
+  self.skipWaiting();
+});
 
-importScripts(
-  "/precache-manifest.80b777ec7deaaa9de8ffa59969876f82.js"
-);
-
-workbox.clientsClaim();
-
-/**
- * The workboxSW.precacheAndRoute() method efficiently caches and responds to
- * requests for URLs in the manifest.
- * See https://goo.gl/S9QRab
- */
-self.__precacheManifest = [].concat(self.__precacheManifest || []);
-workbox.precaching.suppressWarnings();
-workbox.precaching.precacheAndRoute(self.__precacheManifest, {});
-
-workbox.routing.registerNavigationRoute("/index.html", {
-  
-  blacklist: [/^\/_/,/\/[^/]+\.[^/]+$/],
+self.addEventListener("activate", function (event) {
+  event.waitUntil(
+    Promise.resolve()
+      .then(function () {
+        return caches.keys();
+      })
+      .then(function (keys) {
+        return Promise.all(
+          keys.map(function (key) {
+            return caches.delete(key);
+          })
+        );
+      })
+      .catch(function () {})
+      .then(function () {
+        return self.registration.unregister();
+      })
+      .catch(function () {})
+  );
 });
