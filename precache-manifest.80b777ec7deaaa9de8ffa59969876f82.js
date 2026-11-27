@@ -4,7 +4,7 @@ self.__precacheManifest = [
     "url": "/static/css/main.1b38c49e.chunk.css"
   },
   {
-    "revision": "fa13b28e409ebb0e91fd",
+    "revision": "efe629bc6fd6a998faef",
     "url": "/static/js/main.c0bc7cf0.chunk.js"
   },
   {
